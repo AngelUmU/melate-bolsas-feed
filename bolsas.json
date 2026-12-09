@@ -1,5 +1,5 @@
 {
-  "generado_utc": "2026-12-09T01:00:13.785410+00:00",
+  "generado_utc": "2026-12-09T18:43:19.105311+00:00",
   "juegos": {
     "melate": {
       "concurso": 4301,
@@ -44,18 +44,18 @@
       "adicional": null
     },
     "melate_retro": {
-      "concurso": 1692,
-      "bolsa": 5500000,
-      "fecha": "05/12/2026",
+      "concurso": 1693,
+      "bolsa": 8000000,
+      "fecha": "08/12/2026",
       "numeros_ganadores": [
-        19,
+        1,
+        9,
+        10,
+        15,
         23,
-        27,
-        29,
-        32,
-        37
+        28
       ],
-      "adicional": 1
+      "adicional": 37
     }
   },
   "errores": {}
