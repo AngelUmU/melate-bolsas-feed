@@ -1,45 +1,45 @@
 {
-  "generado_utc": "2026-12-23T20:15:20.335721+00:00",
+  "generado_utc": "2026-12-24T12:09:51.206507+00:00",
   "juegos": {
     "melate": {
-      "concurso": 4307,
-      "bolsa": 52700000,
-      "fecha": "20/12/2026",
+      "concurso": 4308,
+      "bolsa": 55600000,
+      "fecha": "23/12/2026",
       "numeros_ganadores": [
-        7,
-        28,
-        30,
-        33,
-        48,
-        49
+        8,
+        13,
+        14,
+        21,
+        29,
+        42
       ],
-      "adicional": 22
+      "adicional": 15
     },
     "revancha": {
-      "concurso": 4307,
-      "bolsa": 40700000,
-      "fecha": "20/12/2026",
+      "concurso": 4308,
+      "bolsa": 43000000,
+      "fecha": "23/12/2026",
       "numeros_ganadores": [
-        4,
-        5,
-        9,
-        25,
-        30,
-        53
+        12,
+        13,
+        29,
+        31,
+        36,
+        38
       ],
       "adicional": null
     },
     "revanchita": {
-      "concurso": 4307,
-      "bolsa": 233600000,
-      "fecha": "20/12/2026",
+      "concurso": 4308,
+      "bolsa": 10000000,
+      "fecha": "23/12/2026",
       "numeros_ganadores": [
-        15,
-        31,
+        6,
+        13,
+        38,
         43,
-        45,
-        48,
-        56
+        46,
+        47
       ],
       "adicional": null
     },
